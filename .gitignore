@@ -1,1 +1,17 @@
 docs/
+
+docs/
+# Ignore key files for decrypting credentials and more.
+config/*.key
+.kamal/secrets*
+
+/.bundle
+/log/*
+/tmp/*
+/storage/*
+/vendor/bundle
+.env
+.env.*
+.DS_Store
+.codex
+coverage/
